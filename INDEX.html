@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Histórico SIBi-Unisanta</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .header {
+            text-align: center;
+            padding: 60px 20px;
+            background: rgba(255, 255, 255, 0.1);
+        }
+
+        .header h1 {
+            font-size: 3rem;
+            color: white;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+
+        .header p {
+            font-size: 1.2rem;
+            color: rgba(255, 255, 255, 0.9);
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .timeline-container {
+            max-width: 1000px;
+            margin: 50px auto;
+            padding: 0 20px;
+        }
+
+        .timeline-item {
+            background: white;
+            margin: 30px 0;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .timeline-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+        }
+
+        .timeline-year {
+            background: linear-gradient(135deg, #4a90e2, #2563eb);
+            color: white;
+            padding: 10px 20px;
+            border-radius: 25px;
+            display: inline-block;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        .timeline-title {
+            font-size: 1.5rem;
+            color: #2563eb;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+
+        .timeline-description {
+            color: #666;
+            font-size: 1rem;
+            line-height: 1.6;
+            display: none;
+        }
+
+        .timeline-description.active {
+            display: block;
+            margin-top: 15px;
+        }
+
+        .ana-maria {
+            color: #FFD700;
+            font-weight: bold;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 40px 20px;
+            background: rgba(255, 255, 255, 0.1);
+            margin-top: 50px;
+        }
+
+        .footer p {
+            color: rgba(255, 255, 255, 0.9);
+        }
+
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 2rem;
+            }
+            
+            .timeline-item {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <h1>SIBi-Unisanta</h1>
+        <p>Sistema Integrado de Bibliotecas da Universidade Santa Cecília - Uma jornada de 50 anos dedicada ao conhecimento e à pesquisa</p>
+    </header>
+
+    <div class="timeline-container">
+        <div class="timeline-item" onclick="toggleContent(this)">
+            <div class="timeline-year">1970</div>
+            <div class="timeline-title">Fundação da Biblioteca Central</div>
+            <div class="timeline-description">
+                Em 1970, com o crescimento da Universidade Santa Cecília, foi fundada a Biblioteca Central, que se tornaria o embrião do futuro Sistema Integrado de Bibliotecas (SIBi). Este marco representou o início de uma jornada dedicada ao conhecimento e à pesquisa acadêmica. O horário de funcionamento da Biblioteca Central era de segunda a sexta-feira, das 8h às 21h45, e aos sábados, das 8h às 11h45.
+            </div>
+        </div>
+
+        <div class="timeline-item" onclick="toggleContent(this)">
+            <div class="timeline-year">1985</div>
+            <div class="timeline-title">Implementação do Primeiro Sistema de Catalogação Automatizado</div>
+            <div class="timeline-description">
+                O SIBi-Unisanta deu um passo importante na modernização de seus serviços com a implementação do primeiro sistema de catalogação automatizado, agilizando o acesso ao acervo e revolucionando a forma como os usuários interagiam com os recursos da biblioteca.
+            </div>
+        </div>
+
+        <div class="timeline-item" onclick="toggleContent(this)">
+            <div class="timeline-year">1998</div>
+            <div class="timeline-title">Lançamento do Catálogo Online (OPAC)</div>
+            <div class="timeline-description">
+                A década de 90 marcou a chegada da internet e o SIBi-Unisanta não ficou para trás. Em 1998, foi lançado o Catálogo Online (OPAC), permitindo que os usuários consultassem o acervo de qualquer lugar, democratizando o acesso à informação. Nesta época, as bibliotecárias <span class="ana-maria">Ana Maria</span> e Maria Angela estavam ativamente envolvidas na modernização dos serviços, como visto em eventos que promoviam o 'NOVO PARADIGMA RUMO AO TERCEIRO MILÊNIO' e a 'BIBLIOTECA VIRTUAL BIBLIOTECA ELETRÔNICA BIBLIOTECA DIGITAL'.
+            </div>
+        </div>
+
+        <div class="timeline-item" onclick="toggleContent(this)">
+            <div class="timeline-year">2000</div>
+            <div class="timeline-title">Lançamento do Projeto Pro Ler</div>
+            <div class="timeline-description">
+                No início dos anos 2000, o SIBi-Unisanta lançou o projeto 'Pro Ler', com o objetivo de incentivar a leitura e a cultura na comunidade acadêmica. A bibliotecária <span class="ana-maria">Ana Maria</span> teve um papel fundamental na idealização e execução deste projeto, que se tornou um marco na promoção da leitura na universidade.
+            </div>
+        </div>
+
+        <div class="timeline-item" onclick="toggleContent(this)">
+            <div class="timeline-year">2008</div>
+            <div class="timeline-title">Lançamento do Livro Viva Pagu</div>
+            <div class="timeline-description">
+                Em 2008, o SIBi-Unisanta sediou o lançamento do livro 'Viva Pagu', um evento que contou com a presença das bibliotecárias Cibele Araujo e <span class="ana-maria">Ana Maria</span>, reforçando o compromisso da instituição com a cultura e a história local.
+            </div>
+        </div>
+
+        <div class="timeline-item" onclick="toggleContent(this)">
+            <div class="timeline-year">2014</div>
+            <div class="timeline-title">Reinauguração do Centro de Documentação Histórica de Santos (CDHS)</div>
+            <div class="timeline-description">
+                Em 30 de outubro de 2014, o SIBi da Unisanta reinaugurou o Centro de Documentação Histórica de Santos (CDHS) no Bloco M, na Rua Oswaldo Cruz, 277. O objetivo do CDHS é reunir, preservar, divulgar e valorizar as obras de escritores da Baixada Santista. O acervo é formado por 327 títulos e dividido em coleções como Família Teixeira, Martins Fontes, Rui Ribeiro Couto e Literatura. As obras só podem ser consultadas no local.
+            </div>
+        </div>
+
+        <div class="timeline-item" onclick="toggleContent(this)">
+            <div class="timeline-year">2020</div>
+            <div class="timeline-title">Celebração de 50 Anos e Novos Projetos</div>
+            <div class="timeline-description">
+                Em 2020, o SIBi-Unisanta celebrou 50 anos de história, reafirmando seu compromisso com a educação e a pesquisa, e lançando novos projetos para o futuro, como a expansão de bases de dados e a criação de espaços colaborativos.
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2025 SIBi-Unisanta - Sistema Integrado de Bibliotecas da Universidade Santa Cecília</p>
+    </footer>
+
+    <script>
+        function toggleContent(element) {
+            const description = element.querySelector('.timeline-description');
+            description.classList.toggle('active');
+        }
+    </script>
+</body>
+</html>
+
